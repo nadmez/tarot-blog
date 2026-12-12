@@ -6,7 +6,7 @@ export default function TarotCardTile({ card }) {
   return (
     <article className="rounded-2xl border border-primary/10 bg-white/50 p-2.5">
       <a
-        href={`#${slug}`}
+        href={`/tarot/anlamlar/${slug}`}
         className="group block"
         aria-label={`${name} tarot kartı`}
       >

@@ -287,8 +287,8 @@ describe("card tile content on the page", () => {
     expect(ids).toContain("asalar-ikilisi");
   });
 
-  test("links each card to its own same-page anchor and nothing else", () => {
-    const { container } = render(<TarotPage />);
+  test("links each card to its own detail page and nothing else", () => {
+    render(<TarotPage />);
 
     screen.getAllByRole("article").forEach((article) => {
       const heading = within(article).getByRole("heading", { level: 3 });
@@ -297,9 +297,23 @@ describe("card tile content on the page", () => {
       });
 
       expect(heading.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
-      expect(link).toHaveAttribute("href", `#${heading.id}`);
-      expect(link.getAttribute("href")).not.toMatch(/^\/tarot\/anlamlar\//);
-      expect(container.querySelector(`#${heading.id}`)).not.toBeNull();
+      expect(link).toHaveAttribute("href", `/tarot/anlamlar/${heading.id}`);
+      expect(link.getAttribute("href")).not.toMatch(/^#/);
+    });
+  });
+
+  test("has no card tile linking to a same-page anchor or another route", () => {
+    render(<TarotPage />);
+
+    const cardLinks = screen
+      .getAllByRole("article")
+      .flatMap((article) => within(article).getAllByRole("link"));
+
+    expect(cardLinks).toHaveLength(78);
+    cardLinks.forEach((link) => {
+      expect(link.getAttribute("href")).toMatch(
+        /^\/tarot\/anlamlar\/[a-z0-9-]+$/
+      );
     });
   });
 

@@ -1,0 +1,8 @@
+{
+  "slug": "kiliclar-yedilisi",
+  "keywords": ["gizlilik", "kurnazlık", "kaçamak", "dürüstlük sınavı", "sorumluluk"],
+  "generalMeaning": "Kılıçlar Yedilisi, gölgelerde ilerleyen bir figürü gösterir. Kart, bir şeyi gizlice yapmayı, kısa yoldan çözmeyi ya da başkalarından saklanarak ilerlemeyi anlatır. Bazen bu masum bir saklama hâlidir; bazen de kişinin kendine bile itiraf edemediği bir kaçamaktır. Her iki durumda da ortada bir tür dürüstlük sınavı vardır.\n\nBu kart bazen bir işin yarısını yapıp tamamlanmış gibi göstermeye de işaret eder. Aceleyle hazırlanmış, sağlam görünen ama içi boş bir sonuç ortaya çıkar. Kılıçlar Yedilisi, kişiyi kolay yolu seçmenin uzun vadede nelere mal olabileceğini düşünmeye davet eder. Bazen de bu gizliliğin tek çıkar yol olduğunu, kişinin kendini korumak için sessiz kaldığını hatırlatır.",
+  "reversed": "Ters döndüğünde kart, saklanacak yerin kalmadığını söyler. Gizli kalan işler ortaya dökülür ve kişi sorumluluk almak zorunda kalır. Bu bir itiraf, bir özür ya da yanlış bir yolu düzeltme çabası olabilir. Zor olsa da bu yüzleşme bir rahatlama getirir. Doğru olanı yapmak, kestirmeden gitmekten her zaman daha hafif bir vicdan bırakır.",
+  "affirmation": "Kısa yolu değil, içimin rahat ettiği yolu seçiyorum.",
+  "journalingPrompt": "Bir şeyi çevrenden ya da kendinden saklıyor musun? Bu saklama hâli sana ne sağlıyor, ne kaybettiriyor?"
+}

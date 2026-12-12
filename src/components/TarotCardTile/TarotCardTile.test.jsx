@@ -25,7 +25,7 @@ describe("TarotCardTile", () => {
     expect(heading).toHaveAttribute("id", "deli");
 
     const link = scope.getByRole("link", { name: /^Deli/ });
-    expect(link).toHaveAttribute("href", "#deli");
+    expect(link).toHaveAttribute("href", "/tarot/anlamlar/deli");
 
     expect(scope.getByText(CARD.meaning)).toBeInTheDocument();
   });
@@ -50,7 +50,7 @@ describe("TarotCardTile", () => {
     ).toHaveAttribute("id", "deli");
     expect(scope.getByRole("link", { name: /^Deli/ })).toHaveAttribute(
       "href",
-      "#deli"
+      "/tarot/anlamlar/deli"
     );
     expect(scope.getByText(CARD.meaning)).toBeInTheDocument();
   });
@@ -75,7 +75,7 @@ describe("TarotCardTile", () => {
     ).toHaveAttribute("id", "deli");
     expect(scope.getByRole("link", { name: /^Deli/ })).toHaveAttribute(
       "href",
-      "#deli"
+      "/tarot/anlamlar/deli"
     );
   });
 });

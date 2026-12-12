@@ -1,0 +1,9 @@
+{
+  "slug": "adalet",
+  "keywords": ["denge", "dürüstlük", "sorumluluk", "neden-sonuç", "tarafsızlık"],
+  "attributes": "Terazi burcu, hava elementi",
+  "generalMeaning": "Adalet kartı, bugün yaşadıklarının geçmişteki davranışlarının bir yansıması olabileceğini söyler. Elindeki terazi, olayları duyguların bulanıklığından sıyırıp gerçekten tartmanı ister. Bir karar vermeden önce her iki tarafı da dinlemek, kendi payını dürüstçe görmek ve sonuçlarına katlanmayı göze almak bu kartın özüdür. Hukuki bir mesele varsa, süreç çoğu zaman lehine ilerler; yeter ki gerçekten adil davran.\n\nAdalet aynı zamanda kendine karşı dürüst olmayı kapsar. Başkalarına gösterdiğin anlayışı kendinden esirgememek, verdiğinle aldığın arasında bir denge kurmak gerekir. Doğru şeyi yapmak her zaman kolay değil, ama uzun vadede içini rahat tutan tek yol bu.",
+  "reversed": "Ters geldiğinde haksızlık duygusu ağır basabilir. Kurallarla oynayarak bir sonuç elde etmeye çalışmak, eninde sonunda sana zarar verir. Bir süreç askıda kalabilir ya da güvenmediğin kişilerle karşı karşıya gelebilirsin. Bu dönemde öfkeyle değil, soğukkanlı bir dikkatle kendi sınırlarını korumak ve gerekiyorsa yardım istemek önemli.",
+  "affirmation": "Bana davranılmasını istediğim şekilde davranır, kendi payımı dürüstçe kabul ederim.",
+  "journalingPrompt": "Haksızlığa uğradığını hissettiğin bir anı yaz. O olayda başkalarının payı kadar senin payına düşen neydi?"
+}

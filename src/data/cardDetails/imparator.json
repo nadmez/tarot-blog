@@ -1,0 +1,9 @@
+{
+  "slug": "imparator",
+  "keywords": ["düzen", "otorite", "sınırlar", "istikrar", "sorumluluk"],
+  "attributes": "Burç: Koç",
+  "generalMeaning": "İmparator, bir şeyin ayakta kalması için sağlam bir yapı gerektiğini hatırlatır. Duygular ve hayaller değerlidir, ama onları taşıyacak bir düzen yoksa her şey dağılmaya başlar. Bu kart, hayatında söz sahibi olmanın, kararlarının arkasında durmanın ve belki de yeni bir sorumluluk üstlenmenin zamanı geldiğini söyler.\n\nOtoriteyi baskıyla karıştırmadan da güçlü olabilirsin. Bir çocuğu, bir ekibi ya da yalnızca kendi günlerini yönetirken ölçülü ve tutarlı olmak, çevrendekilere güven verir. İşler ciddiyet istiyor. Egonu bir kenara bırakıp yapılması gerekeni yaptığında, saygı kendiliğinden gelir.",
+  "reversed": "Ters İmparator, sağlam görünen bir düzenin içten çatladığını gösterir. Kontrolü elinde tutmaya çalışırken katılaşmış olabilirsin; ya da sorumluluğu kimse üstlenmediği için her şey başıboş kalmıştır. Zayıf bir liderlik, zayıf sonuçlar getirir. Hayatında seni yönetmeye çalışan bir her şeyi bilen varsa, sınırlarını net çiz. Ego bir kenara bırakıldığında gerçekten önemli olan görünür hale gelir.",
+  "affirmation": "Hayatıma sağlam ve esnek sınırlar koyarak kendime ve çevreme güven veriyorum.",
+  "journalingPrompt": "Hangi alanda düzen kurmam gerekiyor? Kontrol etmekle ilgilenmek arasındaki farkı nerede yaşıyorum?"
+}

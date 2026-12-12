@@ -1,0 +1,9 @@
+{
+  "slug": "buyucu",
+  "keywords": ["niyet", "beceri", "odak", "potansiyel", "dönüşüm"],
+  "attributes": "Gezegen: Merkür",
+  "generalMeaning": "Büyücü, elinde zaten var olanı fark etmeyi anlatır. Masanın üzerinde dört unsur, yani dört farklı araç durur: aklın, sözün, emeğin ve duyguların. Niyetini netleştirdiğinde bu dağınık parçalar tek bir yöne akar.\n\nKart, birikimine güvenip harekete geçmenin zamanı olduğunu söyler. Bir işi başlatmak, bir yeteneği görünür kılmak ya da bir ilişkideki çekimi dürüstçe kabul etmek için zemin yeterince olgun. Dikkat dağıtan şeyleri bir kenara bırakıp ne istediğini açıkça sorduğunda, sözlerin de eylemlerin de aynı yöne bakar.",
+  "reversed": "Ters Büyücü, araçlar elinde olduğu halde onları doğru zamanda kullanmadığını fısıldar. Bir konuda henüz hazır olmayabilirsin ya da bildiğini sandığın bir alanda acele ediyorsundur. Yeteneği başkaları üzerinde üstünlük kurmak için kullanmak da bu kartın gölgesinde yer alır. Aceleci bir hamle seni çırak gibi gösterir; bir adım geri çekilip eksiğini görmek ustalığa giden yolu açar. Küçük bir deneme, eksiğini görmeni ve tamamlamanı sağlar.",
+  "affirmation": "Elimdeki yetenekleri sakin bir odakla, kimseye zarar vermeden hayata geçiriyorum.",
+  "journalingPrompt": "Hangi yeteneğimi küçümsüyorum? Bu yeteneği bugün somut olarak nasıl kullanabilirim?"
+}
