@@ -11,13 +11,12 @@ const NAV_ITEMS = [
     children: [
       { label: "Tarot Kart Tavsiyeleri", href: "/tarot/tavsiyeler" },
       { label: "Tarot Kart Anlamları", href: "/tarot/anlamlar" },
-      { label: "Tarot Açılımları", href: "/tarot/acilimlar" },
       { label: "Ağızdan Ağıza Tarot", href: "/tarot/agizdan-agiza" },
     ],
   },
   { label: "Blog", href: "/blog" },
   { label: "Podcastler", href: "/podcastler" },
-  { label: "Ücretsiz Haber Bülteni", href: "/haber-bulteni" },
+  { label: "Haber Bülteni", href: "/haber-bulteni" },
 ];
 
 export default function Header() {

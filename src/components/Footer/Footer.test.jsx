@@ -33,6 +33,8 @@ test("renders footer structure and links", () => {
   expect(screen.getByText(/Kartlar bir hikâye anlatır/i)).toBeInTheDocument();
   expect(screen.getByText(/ücretsiz bültene katıl/i)).toBeInTheDocument();
 
+  expect(screen.getByText("Haber Bülteni")).toBeInTheDocument();
+  expect(screen.queryByText("Ücretsiz Haber Bülteni")).not.toBeInTheDocument();
   expect(screen.getByRole("link", { name: "Abone Ol" })).toHaveAttribute(
     "href",
     "/haber-bulteni"

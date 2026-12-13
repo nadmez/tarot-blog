@@ -34,7 +34,7 @@ export default function Footer() {
           </nav>
 
           <div className="max-w-xs">
-            <p className="text-sm font-semibold">Ücretsiz Haber Bülteni</p>
+            <p className="text-sm font-semibold">Haber Bülteni</p>
             <p className="mt-2 text-sm text-white/70">
               Tarot açılımları, kart yorumları ve yeni yazılar için ücretsiz
               bültene katıl; yeni içerikler doğrudan e-postana gelsin.
