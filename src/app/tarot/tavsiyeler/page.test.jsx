@@ -154,7 +154,7 @@ describe("card tile content on the page", () => {
         const link = scope.getByRole("link", {
           name: new RegExp(`^${escapeRegExp(card.name)}`),
         });
-        expect(link).toHaveAttribute("href", `/tarot/anlamlar/${card.slug}`);
+        expect(link).toHaveAttribute("href", `/tarot/tavsiyeler/${card.slug}`);
 
         const advice = tarotAdviceBySlug[card.slug];
         const paragraph = article.querySelector("p");
@@ -173,7 +173,7 @@ describe("card tile content on the page", () => {
 
     ALL_CARDS.forEach((card) => {
       const article = container.querySelector(
-        `article:has([href="/tarot/anlamlar/${card.slug}"])`
+        `article:has([href="/tarot/tavsiyeler/${card.slug}"])`
       );
       expect(article).not.toBeNull();
 
@@ -199,8 +199,9 @@ describe("card tile content on the page", () => {
     expect(cardLinks).toHaveLength(78);
     cardLinks.forEach((link) => {
       expect(link.getAttribute("href")).toMatch(
-        /^\/tarot\/anlamlar\/[a-z0-9-]+$/
+        /^\/tarot\/tavsiyeler\/[a-z0-9-]+$/
       );
+      expect(link.getAttribute("href")).not.toMatch(/^\/tarot\/anlamlar\//);
       expect(link.getAttribute("href")).not.toMatch(/^#/);
     });
   });

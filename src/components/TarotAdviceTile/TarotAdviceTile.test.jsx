@@ -25,7 +25,7 @@ describe("TarotAdviceTile", () => {
     expect(heading).toBeInTheDocument();
 
     const link = scope.getByRole("link", { name: /^Deli/ });
-    expect(link).toHaveAttribute("href", "/tarot/anlamlar/deli");
+    expect(link).toHaveAttribute("href", "/tarot/tavsiyeler/deli");
 
     expect(scope.getByText(ADVICE)).toBeInTheDocument();
     expect(scope.queryByText(/Tavsiye/i)).not.toBeInTheDocument();
@@ -81,7 +81,7 @@ describe("TarotAdviceTile", () => {
       ).toBeInTheDocument();
       expect(scope.getByRole("link", { name: /^Deli/ })).toHaveAttribute(
         "href",
-        "/tarot/anlamlar/deli"
+        "/tarot/tavsiyeler/deli"
       );
     }
   );
@@ -109,7 +109,7 @@ describe("TarotAdviceTile", () => {
       ).toBeInTheDocument();
       expect(scope.getByRole("link", { name: /^Deli/ })).toHaveAttribute(
         "href",
-        "/tarot/anlamlar/deli"
+        "/tarot/tavsiyeler/deli"
       );
       expect(scope.getByText(ADVICE)).toBeInTheDocument();
     }
