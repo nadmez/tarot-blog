@@ -2,11 +2,10 @@ import { expect, test } from "@playwright/test";
 
 const FOOTER_LINKS = [
   { label: "Ana Sayfa", href: "/" },
-  { label: "Hakkında", href: "/hakkinda" },
   { label: "Tarot", href: "/tarot" },
   { label: "Blog", href: "/blog" },
   { label: "Podcastler", href: "/podcastler" },
-  { label: "Bağlan", href: "/baglan" },
+  { label: "Bana Ulaşın", href: "/baglan" },
 ];
 
 test.describe("footer", () => {
@@ -24,6 +23,12 @@ test.describe("footer", () => {
         nav.getByRole("link", { name: label, exact: true })
       ).toHaveAttribute("href", href);
     }
+    await expect(
+      nav.getByRole("link", { name: "Hakkında", exact: true })
+    ).toHaveCount(0);
+    await expect(
+      nav.getByRole("link", { name: "Bağlan", exact: true })
+    ).toHaveCount(0);
   });
 
   test("shows the brand name and a copyright line with the current year", async ({
@@ -34,6 +39,7 @@ test.describe("footer", () => {
     await expect(footer).toContainText(
       `© ${new Date().getFullYear()} Tarot Falı. Tüm hakları saklıdır.`
     );
+    await expect(footer).not.toContainText(/lorem ipsum/i);
   });
 
   test("newsletter call to action links to /haber-bulteni", async ({

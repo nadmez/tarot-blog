@@ -5,11 +5,10 @@ import Header from ".";
 const PLAIN_NAV_LINKS = [
   { label: "Blog", href: "/blog" },
   { label: "Podcastler", href: "/podcastler" },
-  { label: "Bağlan", href: "/baglan" },
   { label: "Ücretsiz Haber Bülteni", href: "/haber-bulteni" },
 ];
 
-const DROPDOWN_LABELS = ["Hakkında", "Tarot"];
+const DROPDOWN_LABELS = ["Tarot"];
 
 test("renders header structure on initial load", () => {
   const { container } = render(<Header />);
@@ -29,12 +28,22 @@ test("renders header structure on initial load", () => {
   expect(
     nav.queryByRole("link", { name: "Ana Sayfa" })
   ).not.toBeInTheDocument();
+  expect(nav.queryByRole("link", { name: "Bağlan" })).not.toBeInTheDocument();
+  expect(
+    nav.queryByRole("link", { name: "Bana Ulaşın" })
+  ).not.toBeInTheDocument();
 
   for (const label of DROPDOWN_LABELS) {
     const button = nav.getByRole("button", { name: label });
     expect(button).toHaveAttribute("aria-haspopup", "true");
     expect(button).toHaveAttribute("aria-expanded", "false");
   }
+
+  expect(
+    nav.queryByRole("button", { name: "Hakkında" })
+  ).not.toBeInTheDocument();
+  expect(nav.queryByRole("link", { name: "Hakkında" })).not.toBeInTheDocument();
+  expect(screen.queryByText("Benim Yaklaşımım")).not.toBeInTheDocument();
 
   expect(screen.getByRole("button", { name: /Giriş/i })).toHaveTextContent(
     "Giriş Yap"

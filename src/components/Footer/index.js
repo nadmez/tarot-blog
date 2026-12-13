@@ -2,11 +2,10 @@ import Link from "next/link";
 
 const FOOTER_LINKS = [
   { label: "Ana Sayfa", href: "/" },
-  { label: "Hakkında", href: "/hakkinda" },
   { label: "Tarot", href: "/tarot" },
   { label: "Blog", href: "/blog" },
   { label: "Podcastler", href: "/podcastler" },
-  { label: "Bağlan", href: "/baglan" },
+  { label: "Bana Ulaşın", href: "/baglan" },
 ];
 
 export default function Footer() {
@@ -17,7 +16,8 @@ export default function Footer() {
           <div>
             <p className="font-heading text-lg font-semibold">Tarot Falı</p>
             <p className="mt-2 max-w-xs text-sm text-white/70">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Kartlar bir hikâye anlatır, sonunu ise sen yazarsın. Günlük
+              kararların için açık ve anlaşılır tarot rehberliği.
             </p>
           </div>
 
@@ -36,7 +36,8 @@ export default function Footer() {
           <div className="max-w-xs">
             <p className="text-sm font-semibold">Ücretsiz Haber Bülteni</p>
             <p className="mt-2 text-sm text-white/70">
-              Lorem ipsum dolor sit amet consectetur adipiscing.
+              Tarot açılımları, kart yorumları ve yeni yazılar için ücretsiz
+              bültene katıl; yeni içerikler doğrudan e-postana gelsin.
             </p>
             <Link
               href="/haber-bulteni"

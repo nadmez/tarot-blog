@@ -4,11 +4,10 @@ import Footer from ".";
 
 const FOOTER_LINKS = [
   { label: "Ana Sayfa", href: "/" },
-  { label: "Hakkında", href: "/hakkinda" },
   { label: "Tarot", href: "/tarot" },
   { label: "Blog", href: "/blog" },
   { label: "Podcastler", href: "/podcastler" },
-  { label: "Bağlan", href: "/baglan" },
+  { label: "Bana Ulaşın", href: "/baglan" },
 ];
 
 test("renders footer structure and links", () => {
@@ -27,6 +26,12 @@ test("renders footer structure and links", () => {
       href
     );
   }
+
+  expect(nav.queryByRole("link", { name: "Bağlan" })).not.toBeInTheDocument();
+  expect(nav.queryByRole("link", { name: "Hakkında" })).not.toBeInTheDocument();
+  expect(screen.queryByText(/lorem ipsum/i)).not.toBeInTheDocument();
+  expect(screen.getByText(/Kartlar bir hikâye anlatır/i)).toBeInTheDocument();
+  expect(screen.getByText(/ücretsiz bültene katıl/i)).toBeInTheDocument();
 
   expect(screen.getByRole("link", { name: "Abone Ol" })).toHaveAttribute(
     "href",

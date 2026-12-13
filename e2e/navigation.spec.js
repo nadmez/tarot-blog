@@ -1,10 +1,8 @@
 import { expect, test } from "@playwright/test";
 
 const SIMPLE_NAV = [
-  { label: "Ana Sayfa", href: "/" },
   { label: "Blog", href: "/blog" },
   { label: "Podcastler", href: "/podcastler" },
-  { label: "Bağlan", href: "/baglan" },
   { label: "Ücretsiz Haber Bülteni", href: "/haber-bulteni" },
 ];
 
@@ -13,11 +11,6 @@ const TAROT_CHILDREN = [
   { label: "Tarot Kart Anlamları", href: "/tarot/anlamlar" },
   { label: "Tarot Açılımları", href: "/tarot/acilimlar" },
   { label: "Ağızdan Ağıza Tarot", href: "/tarot/agizdan-agiza" },
-];
-
-const ABOUT_CHILDREN = [
-  { label: "Hakkında", href: "/hakkinda" },
-  { label: "Benim Yaklaşımım", href: "/hakkinda/yaklasimim" },
 ];
 
 test.describe("desktop header", () => {
@@ -50,6 +43,15 @@ test.describe("desktop header", () => {
         nav.getByRole("link", { name: label, exact: true })
       ).toHaveAttribute("href", href);
     }
+    await expect(
+      nav.getByRole("link", { name: "Ana Sayfa", exact: true })
+    ).toHaveCount(0);
+    await expect(
+      nav.getByRole("link", { name: "Bağlan", exact: true })
+    ).toHaveCount(0);
+    await expect(
+      nav.getByRole("button", { name: "Hakkında", exact: true })
+    ).toHaveCount(0);
   });
 
   test("opens and closes the Tarot dropdown via its toggle button", async ({
@@ -73,16 +75,6 @@ test.describe("desktop header", () => {
     await expect(
       nav.getByRole("link", { name: "Tarot Kart Anlamları" })
     ).toHaveCount(0);
-  });
-
-  test("opens the Hakkında dropdown with both entries", async ({ page }) => {
-    const nav = page.getByRole("navigation", { name: "Ana menü" });
-    await nav.getByRole("button", { name: "Hakkında" }).click();
-    for (const { label, href } of ABOUT_CHILDREN) {
-      await expect(
-        nav.getByRole("link", { name: label, exact: true })
-      ).toHaveAttribute("href", href);
-    }
   });
 
   test("closes an open dropdown when clicking outside the nav", async ({
@@ -214,10 +206,10 @@ test.describe("mobile header", () => {
   test("navigates from a nested mobile link", async ({ page }) => {
     await page.getByRole("button", { name: "Menüyü aç" }).click();
     const menu = page.getByRole("navigation", { name: "Mobil menü" });
-    await menu.getByRole("button", { name: "Hakkında" }).click();
-    await menu.getByRole("link", { name: "Benim Yaklaşımım" }).click();
+    await menu.getByRole("button", { name: "Tarot" }).click();
+    await menu.getByRole("link", { name: "Tarot Kart Tavsiyeleri" }).click();
 
-    await expect(page).toHaveURL("/hakkinda/yaklasimim");
+    await expect(page).toHaveURL("/tarot/tavsiyeler");
     await expect(
       page.getByRole("navigation", { name: "Mobil menü" })
     ).toHaveCount(0);

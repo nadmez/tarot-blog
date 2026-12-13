@@ -6,14 +6,6 @@ import { ChevronIcon, CloseIcon, MenuIcon, MoonIcon } from "../icons";
 
 const NAV_ITEMS = [
   {
-    label: "Hakkında",
-    href: "/hakkinda",
-    children: [
-      { label: "Hakkında", href: "/hakkinda" },
-      { label: "Benim Yaklaşımım", href: "/hakkinda/yaklasimim" },
-    ],
-  },
-  {
     label: "Tarot",
     href: "/tarot",
     children: [
@@ -25,7 +17,6 @@ const NAV_ITEMS = [
   },
   { label: "Blog", href: "/blog" },
   { label: "Podcastler", href: "/podcastler" },
-  { label: "Bağlan", href: "/baglan" },
   { label: "Ücretsiz Haber Bülteni", href: "/haber-bulteni" },
 ];
 
