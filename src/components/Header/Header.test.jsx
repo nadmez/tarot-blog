@@ -3,7 +3,6 @@ import { expect, test } from "vitest";
 import Header from ".";
 
 const PLAIN_NAV_LINKS = [
-  { label: "Ana Sayfa", href: "/" },
   { label: "Blog", href: "/blog" },
   { label: "Podcastler", href: "/podcastler" },
   { label: "Bağlan", href: "/baglan" },
@@ -26,6 +25,10 @@ test("renders header structure on initial load", () => {
     const link = nav.getByRole("link", { name: label });
     expect(link).toHaveAttribute("href", href);
   }
+
+  expect(
+    nav.queryByRole("link", { name: "Ana Sayfa" })
+  ).not.toBeInTheDocument();
 
   for (const label of DROPDOWN_LABELS) {
     const button = nav.getByRole("button", { name: label });

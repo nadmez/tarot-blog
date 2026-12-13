@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ChevronIcon, CloseIcon, MenuIcon, MoonIcon } from "../icons";
 
 const NAV_ITEMS = [
-  { label: "Ana Sayfa", href: "/" },
   {
     label: "Hakkında",
     href: "/hakkinda",
