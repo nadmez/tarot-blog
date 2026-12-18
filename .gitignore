@@ -3,6 +3,9 @@
 # local git worktrees
 /.worktrees/
 
+# local blog drafts
+/blogs
+
 # dependencies
 /node_modules
 /.pnp
